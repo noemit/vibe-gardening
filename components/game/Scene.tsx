@@ -4,15 +4,25 @@ import {
   Bounds,
   ContactShadows,
   Environment,
-  Html,
   OrbitControls,
   Sky,
 } from "@react-three/drei";
 import { useFrame, type ThreeEvent } from "@react-three/fiber";
-import { Fragment, Suspense, useMemo, useRef, useState } from "react";
+import {
+  Fragment,
+  Suspense,
+  useCallback,
+  useMemo,
+  useRef,
+  useState,
+  type ElementRef,
+} from "react";
 import * as THREE from "three";
 import { HDRI_PUBLIC_PATH } from "@/lib/constants";
 import { getSelectedLowpolyUrls } from "@/lib/selected-lowpoly";
+import type { GardenTool } from "./GameToolContext";
+import { useGardenTool } from "./GameToolContext";
+import { SpadeGardenEffects } from "./SpadeGardenEffects";
 import { FbxModel } from "./FbxModel";
 import { ObjModel } from "./ObjModel";
 
@@ -26,6 +36,9 @@ const FENCE_MODEL_URL = "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-
 /** Second patch-grass-foliage duplicate: beige-brown tint vs natural green. */
 const FOLIAGE_BEIGE_BROWN = "#c4a882";
 const DIRT_PATCH_DUPLICATE_OFFSET = 8;
+/** Temporary dug-up soil; then bare ground (invisible — matches surrounding grass). */
+const DIRT_PILE_LIFETIME_MS = 120_000;
+
 const HELPER_EYES = {
   x: 0,
   y: 0.62,
@@ -178,7 +191,7 @@ function Ground({
       position={[0, 0, 0]}
       receiveShadow
       material={grass}
-      onClick={(e) => {
+      onDoubleClick={(e) => {
         e.stopPropagation();
         onGroundClick(e.point);
       }}
@@ -197,6 +210,31 @@ function LoadingFallback() {
   );
 }
 
+function DirtPileMesh({
+  position,
+  rotationY,
+}: {
+  position: [number, number, number];
+  rotationY: number;
+}) {
+  return (
+    <group position={position} rotation={[0, rotationY, 0]}>
+      <mesh castShadow receiveShadow position={[0, 0.2, 0]} scale={[1, 0.5, 1]}>
+        <sphereGeometry args={[0.5, 14, 12]} />
+        <meshStandardMaterial color="#5a4a3c" roughness={0.97} metalness={0.02} />
+      </mesh>
+      <mesh castShadow receiveShadow position={[0.18, 0.12, 0.12]} scale={[0.55, 0.35, 0.55]}>
+        <sphereGeometry args={[0.22, 8, 8]} />
+        <meshStandardMaterial color="#4d3f34" roughness={0.98} />
+      </mesh>
+    </group>
+  );
+}
+
+function placementKeyForIndex(i: number) {
+  return `plant-${i}`;
+}
+
 type Placement = {
   url: string;
   isObjFallback: boolean;
@@ -208,6 +246,13 @@ type Placement = {
 type ModelOverride = {
   position: [number, number, number];
   scale: number;
+};
+
+type DirtPileInstance = {
+  id: string;
+  position: [number, number, number];
+  rotationY: number;
+  expiresAt: number;
 };
 
 const INITIAL_MODEL_OVERRIDES: Record<string, ModelOverride> = {
@@ -375,23 +420,33 @@ function CakeSlicerHelper({
 function GardenModels({
   placements,
   overrides,
-  onSelect,
+  tool,
+  dugPlacementKeys,
+  onDigPlant,
 }: {
   placements: Placement[];
   overrides: Record<string, ModelOverride | undefined>;
-  onSelect: (url: string) => void;
+  tool: GardenTool;
+  dugPlacementKeys: Record<string, true | undefined>;
+  onDigPlant: (placementKey: string, position: [number, number, number], rotationY: number) => void;
 }) {
   return (
     <>
       {placements.map((placement, i) => {
+        const pk = placementKeyForIndex(i);
+        if (dugPlacementKeys[pk]) return null;
+
         const override = overrides[placement.url];
         const position = override?.position ?? placement.position;
         const scale =
           placement.packageScale * getModelScaleOverride(placement.url) * (override?.scale ?? 1);
-        const clickHandler = (e: ThreeEvent<MouseEvent>) => {
+
+        const digHandler = (e: ThreeEvent<MouseEvent>) => {
           e.stopPropagation();
-          onSelect(placement.url);
+          if (tool !== "spade") return;
+          onDigPlant(pk, position, placement.rotationY);
         };
+
         if (placement.url === HELPER_MODEL_URL) {
           return (
             <CakeSlicerHelper
@@ -400,7 +455,9 @@ function GardenModels({
               scale={scale}
               rotationY={placement.rotationY}
               startPosition={position}
-              onClick={clickHandler}
+              onClick={(e) => {
+                e.stopPropagation();
+              }}
             />
           );
         }
@@ -420,7 +477,7 @@ function GardenModels({
                 position={position}
                 rotation={[0, placement.rotationY, 0]}
                 scale={scale}
-                onClick={clickHandler}
+                onClick={digHandler}
               />
               <FbxModel
                 key={`${placement.url}-${i}-green`}
@@ -428,7 +485,7 @@ function GardenModels({
                 position={greenPosition}
                 rotation={[0, placement.rotationY, 0]}
                 scale={scale}
-                onClick={clickHandler}
+                onClick={digHandler}
               />
             </Fragment>
           );
@@ -440,7 +497,7 @@ function GardenModels({
             position={position}
             rotation={[0, placement.rotationY, 0]}
             scale={scale}
-            onClick={clickHandler}
+            onClick={digHandler}
           />
         ) : (
           <FbxModel
@@ -449,7 +506,7 @@ function GardenModels({
             position={position}
             rotation={[0, placement.rotationY, 0]}
             scale={scale}
-            onClick={clickHandler}
+            onClick={digHandler}
           />
         );
       })}
@@ -460,11 +517,9 @@ function GardenModels({
 function GardenFence({
   placements,
   overrides,
-  onSelect,
 }: {
   placements: Placement[];
   overrides: Record<string, ModelOverride | undefined>;
-  onSelect: (url: string) => void;
 }) {
   const segments = useMemo(() => {
     if (placements.length === 0) return [];
@@ -521,7 +576,6 @@ function GardenFence({
           scale={[0.55 * segment.scale, 0.75 * segment.scale, 0.55 * segment.scale]}
           onClick={(e) => {
             e.stopPropagation();
-            onSelect(FENCE_MODEL_URL);
           }}
         />
       ))}
@@ -530,55 +584,58 @@ function GardenFence({
 }
 
 export function Scene() {
+  const { tool } = useGardenTool();
   // Temporary quarantine: Nature-Kit assets currently have unstable color/material behavior.
   const urls = getSelectedLowpolyUrls().filter((url) => !url.includes("/Nature-Kit/"));
   const placements = useMemo(() => buildPlacements(urls), [urls]);
-  const [selectedUrl, setSelectedUrl] = useState<string | null>(null);
-  const [cameraTarget, setCameraTarget] = useState<[number, number, number]>([0, 0.45, 0]);
-  const [overrides, setOverrides] = useState<Record<string, ModelOverride | undefined>>(
-    INITIAL_MODEL_OVERRIDES,
-  );
-  const selectedPlacement = useMemo(
-    () =>
-      placements.find((p) => p.url === selectedUrl) ??
-      (selectedUrl === FENCE_MODEL_URL
-        ? {
-            url: FENCE_MODEL_URL,
-            isObjFallback: false,
-            position: (overrides[FENCE_MODEL_URL]?.position ?? [0, 0, 0]) as [number, number, number],
-            rotationY: 0,
-            packageScale: 1,
-          }
-        : null),
-    [placements, selectedUrl, overrides],
-  );
+  const orbitControlsRef = useRef<ElementRef<typeof OrbitControls>>(null);
+  const desiredTargetRef = useRef(new THREE.Vector3(0, 0.45, 0));
+  const desiredCameraPositionRef = useRef<THREE.Vector3 | null>(null);
+  const [overrides] = useState<Record<string, ModelOverride | undefined>>(INITIAL_MODEL_OVERRIDES);
+  const [dugPlacementKeys, setDugPlacementKeys] = useState<Record<string, true | undefined>>({});
+  const [dirtPiles, setDirtPiles] = useState<DirtPileInstance[]>([]);
 
-  const selectedOverride =
-    (selectedUrl ? overrides[selectedUrl] : undefined) ??
-    (selectedPlacement
-      ? {
-          position: selectedPlacement.position,
-          scale: 1,
-        }
-      : null);
-
-  const updateSelected = (patch: Partial<ModelOverride>) => {
-    if (!selectedPlacement) return;
-    const id = selectedPlacement.url;
-    setOverrides((prev) => {
-      const current = prev[id] ?? {
-        position: [...selectedPlacement.position] as [number, number, number],
-        scale: 1,
-      };
-      return {
+  const handleDigPlant = useCallback(
+    (placementKey: string, position: [number, number, number], rotationY: number) => {
+      setDugPlacementKeys((prev) => ({ ...prev, [placementKey]: true }));
+      setDirtPiles((prev) => [
         ...prev,
-        [id]: {
-          position: patch.position ?? current.position,
-          scale: patch.scale ?? current.scale,
+        {
+          id: `${placementKey}-${Date.now()}`,
+          position: [...position] as [number, number, number],
+          rotationY,
+          expiresAt: Date.now() + DIRT_PILE_LIFETIME_MS,
         },
-      };
+      ]);
+    },
+    [],
+  );
+
+  useFrame((_state, dt) => {
+    const now = Date.now();
+    setDirtPiles((prev) => {
+      if (prev.length === 0) return prev;
+      if (prev.every((p) => now < p.expiresAt)) return prev;
+      return prev.filter((p) => now < p.expiresAt);
     });
-  };
+
+    const controls = orbitControlsRef.current;
+    if (!controls) return;
+    const desiredCameraPosition = desiredCameraPositionRef.current;
+    if (!desiredCameraPosition) return;
+    const alpha = 1 - Math.exp(-6 * dt);
+    _state.camera.position.lerp(desiredCameraPosition, alpha);
+    controls.target.lerp(desiredTargetRef.current, alpha);
+    controls.update();
+    const targetDistance = controls.target.distanceTo(desiredTargetRef.current);
+    const cameraDistance = _state.camera.position.distanceTo(desiredCameraPosition);
+    if (targetDistance < 0.01 && cameraDistance < 0.01) {
+      controls.target.copy(desiredTargetRef.current);
+      _state.camera.position.copy(desiredCameraPosition);
+      desiredCameraPositionRef.current = null;
+      controls.update();
+    }
+  });
 
   return (
     <>
@@ -617,7 +674,15 @@ export function Scene() {
 
         <Ground
           onGroundClick={(point) => {
-            setCameraTarget([point.x, 0.45, point.z]);
+            const controls = orbitControlsRef.current;
+            if (!controls) return;
+            const currentTarget = controls.target.clone();
+            const nextTarget = new THREE.Vector3(point.x, point.y, point.z);
+            const panDelta = nextTarget.clone().sub(currentTarget);
+            desiredTargetRef.current.copy(nextTarget);
+            desiredCameraPositionRef.current = new THREE.Vector3().copy(
+              controls.object.position,
+            ).add(panDelta);
           }}
         />
 
@@ -626,11 +691,19 @@ export function Scene() {
             <GardenModels
               placements={placements}
               overrides={overrides}
-              onSelect={setSelectedUrl}
+              tool={tool}
+              dugPlacementKeys={dugPlacementKeys}
+              onDigPlant={handleDigPlant}
             />
-            <GardenFence placements={placements} overrides={overrides} onSelect={setSelectedUrl} />
+            <GardenFence placements={placements} overrides={overrides} />
           </Bounds>
         ) : null}
+
+        <SpadeGardenEffects />
+
+        {dirtPiles.map((pile) => (
+          <DirtPileMesh key={pile.id} position={pile.position} rotationY={pile.rotationY} />
+        ))}
 
         <ContactShadows
           position={[0, 0.01, 0]}
@@ -642,90 +715,13 @@ export function Scene() {
       </Suspense>
 
       <OrbitControls
+        ref={orbitControlsRef}
         enableDamping
         dampingFactor={0.06}
         minDistance={8}
         maxDistance={120}
         maxPolarAngle={Math.PI / 2 - 0.08}
-        target={cameraTarget}
       />
-
-      {selectedPlacement && selectedOverride ? (
-        <Html fullscreen>
-          <div className="pointer-events-none absolute right-4 top-4 z-50 w-[min(92vw,360px)]">
-            <div className="pointer-events-auto rounded-xl border border-[#2e3a2f] bg-[#0d130ecc]/95 p-3 text-xs text-[#d7e6d6] shadow-lg shadow-black/35 backdrop-blur">
-              <p className="mb-2 text-[11px] uppercase tracking-wide text-[#91b691]">Model editor</p>
-              <p className="mb-2 break-all font-mono text-[10px] text-[#b8cdb8]">{selectedPlacement.url}</p>
-
-              <label className="mb-1 block text-[#9fbd9f]">Scale multiplier</label>
-              <input
-                type="number"
-                step="0.05"
-                min="0.05"
-                value={selectedOverride.scale}
-                onChange={(e) =>
-                  updateSelected({
-                    scale: Number.isFinite(e.currentTarget.valueAsNumber)
-                      ? e.currentTarget.valueAsNumber
-                      : selectedOverride.scale,
-                  })
-                }
-                className="mb-3 w-full rounded border border-[#3b4a3b] bg-[#111911] px-2 py-1 text-sm"
-              />
-
-              <div className="mb-2 grid grid-cols-3 gap-2">
-                {(["x", "y", "z"] as const).map((axis, idx) => (
-                  <label key={axis} className="block">
-                    <span className="mb-1 block text-[#9fbd9f]">{axis.toUpperCase()}</span>
-                    <input
-                      type="number"
-                      step="0.1"
-                      value={selectedOverride.position[idx]}
-                      onChange={(e) => {
-                        const v = Number.isFinite(e.currentTarget.valueAsNumber)
-                          ? e.currentTarget.valueAsNumber
-                          : selectedOverride.position[idx];
-                        const next = [...selectedOverride.position] as [number, number, number];
-                        next[idx] = v;
-                        updateSelected({ position: next });
-                      }}
-                      className="w-full rounded border border-[#3b4a3b] bg-[#111911] px-2 py-1 text-sm"
-                    />
-                  </label>
-                ))}
-              </div>
-
-              <div className="mt-3 flex gap-2">
-                <button
-                  type="button"
-                  onClick={() => {
-                    const payload = JSON.stringify(
-                      {
-                        url: selectedPlacement.url,
-                        scale: Number(selectedOverride.scale.toFixed(3)),
-                        position: selectedOverride.position.map((n) => Number(n.toFixed(3))),
-                      },
-                      null,
-                      2,
-                    );
-                    void navigator.clipboard.writeText(payload);
-                  }}
-                  className="rounded border border-[#4d6a4d] bg-[#1a2a1a] px-2 py-1 text-[11px] hover:bg-[#223522]"
-                >
-                  Copy model transform JSON
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setSelectedUrl(null)}
-                  className="rounded border border-[#5a3b3b] bg-[#2a1717] px-2 py-1 text-[11px] hover:bg-[#3a1d1d]"
-                >
-                  Close
-                </button>
-              </div>
-            </div>
-          </div>
-        </Html>
-      ) : null}
     </>
   );
 }

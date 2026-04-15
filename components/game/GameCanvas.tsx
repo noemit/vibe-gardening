@@ -8,7 +8,7 @@ import { Scene } from "./Scene";
 
 export default function GameCanvas() {
   return (
-    <div className="relative h-dvh w-full">
+    <div className="relative h-full min-h-0 w-full">
       <Canvas
         shadows
         camera={{ position: [14, 9, 16], fov: 48, near: 0.1, far: 260 }}

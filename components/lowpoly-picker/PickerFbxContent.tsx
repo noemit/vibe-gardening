@@ -21,11 +21,13 @@ function normalizePreviewScale(root: THREE.Object3D) {
 
 /** Shared FBX mesh for picker (no Bounds — parent scene frames the grid). */
 export function PickerFbxContent({ url }: { url: string }) {
-  if (url.includes("/Nature-Kit/Models/FBX-format/cactus_tall.fbx")) {
-    return null;
-  }
-  const fbx = useFBX(url);
+  const isBlocked = url.includes("/Nature-Kit/Models/FBX-format/cactus_tall.fbx");
+  const safeUrl = isBlocked
+    ? "/assets/lowpoly/Nature-Kit/Models/FBX-format/cactus_short.fbx"
+    : url;
+  const fbx = useFBX(safeUrl);
   const object = useMemo(() => {
+    if (isBlocked) return new THREE.Group();
     const root = fbx.clone(true);
     root.traverse((child) => {
       const mesh = child as THREE.Mesh;
@@ -42,7 +44,11 @@ export function PickerFbxContent({ url }: { url: string }) {
     fixFbxMaterials(root);
     normalizePreviewScale(root);
     return root;
-  }, [fbx]);
+  }, [fbx, isBlocked]);
+
+  if (isBlocked) {
+    return null;
+  }
 
   return <primitive object={object} />;
 }

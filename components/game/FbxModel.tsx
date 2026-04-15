@@ -22,10 +22,8 @@ export function FbxModel({ url, color, useVertexColors, ...groupProps }: FbxMode
     ? "/assets/lowpoly/Nature-Kit/Models/FBX-format/cactus_short.fbx"
     : url;
   const fbx = useFBX(safeUrl);
-  if (isBlocked) {
-    return null;
-  }
   const object = useMemo(() => {
+    if (isBlocked) return new THREE.Group();
     const root = fbx.clone(true);
     root.traverse((child) => {
       const mesh = child as THREE.Mesh;
@@ -42,7 +40,11 @@ export function FbxModel({ url, color, useVertexColors, ...groupProps }: FbxMode
     fixFbxMaterials(root, { color, useVertexColors });
     normalizeModelScale(root);
     return root;
-  }, [fbx, color, useVertexColors]);
+  }, [fbx, color, useVertexColors, isBlocked]);
+
+  if (isBlocked) {
+    return null;
+  }
 
   return (
     <group {...groupProps}>
