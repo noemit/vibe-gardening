@@ -1,0 +1,3014 @@
+{
+  "generated": "2026-04-07T09:43:57.577Z",
+  "count": 754,
+  "models": [
+    {
+      "id": "Food-Kit/Models/FBX-format/advocado-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/advocado-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/apple-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/apple-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/apple.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/apple.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/avocado.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/avocado.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bacon-raw.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bacon-raw.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bacon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bacon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bag-flat.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bag-flat.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bag.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bag.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/banana.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/banana.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/barrel.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/barrel.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/beet.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/beet.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bottle-ketchup.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bottle-ketchup.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bottle-musterd.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bottle-musterd.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bottle-oil.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bottle-oil.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bowl-broth.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bowl-broth.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bowl-cereal.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bowl-cereal.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bowl-soup.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bowl-soup.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bowl.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bowl.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/bread.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/bread.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/broccoli.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/broccoli.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/burger-cheese-double.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/burger-cheese-double.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/burger-cheese.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/burger-cheese.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/burger-double.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/burger-double.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/burger.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/burger.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cabbage.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cabbage.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cake-birthday.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cake-birthday.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cake-slicer.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cake-slicer.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cake.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cake.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/can-open.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/can-open.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/can-small.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/can-small.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/can.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/can.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/candy-bar-wrapper.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/candy-bar-wrapper.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/candy-bar.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/candy-bar.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/carrot.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/carrot.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/carton-small.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/carton-small.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/carton.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/carton.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cauliflower.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cauliflower.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/celery-stick.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/celery-stick.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cheese-cut.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cheese-cut.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cheese-slicer.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cheese-slicer.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cheese.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cheese.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cherries.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cherries.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/chinese.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/chinese.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/chocolate-wrapper.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/chocolate-wrapper.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/chocolate.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/chocolate.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/chopstic-decorative.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/chopstic-decorative.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/chopstick.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/chopstick.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cocktail.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cocktail.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/coconut-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/coconut-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/coconut.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/coconut.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cookie-chocolate.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cookie-chocolate.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cookie.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cookie.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cooking-fork.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cooking-fork.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cooking-knife-chopping.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cooking-knife-chopping.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cooking-knife.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cooking-knife.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cooking-spatula.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cooking-spatula.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cooking-spoon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cooking-spoon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/corn-dog.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/corn-dog.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/corn.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/corn.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/croissant.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/croissant.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cup-coffee.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cup-coffee.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cup-saucer.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cup-saucer.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cup-tea.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cup-tea.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cup.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cup.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cupcake.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cupcake.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cutting-board-japanese.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cutting-board-japanese.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cutting-board-round.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cutting-board-round.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/cutting-board.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/cutting-board.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/dim-sum.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/dim-sum.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/donut-chocolate.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/donut-chocolate.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/donut-sprinkles.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/donut-sprinkles.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/donut.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/donut.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/egg-cooked.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/egg-cooked.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/egg-cup.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/egg-cup.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/egg-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/egg-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/egg.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/egg.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/eggplant.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/eggplant.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/fish-bones.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/fish-bones.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/fish.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/fish.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/frappe.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/frappe.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/fries-empty.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/fries-empty.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/fries.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/fries.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/frikandel-speciaal.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/frikandel-speciaal.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/frying-pan-lid.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/frying-pan-lid.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/frying-pan.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/frying-pan.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ginger-bread-cutter.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ginger-bread-cutter.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ginger-bread.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ginger-bread.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/glass-wine.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/glass-wine.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/glass.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/glass.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/honey.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/honey.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/hot-dog-raw.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/hot-dog-raw.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/hot-dog.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/hot-dog.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ice-cream-cne.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ice-cream-cne.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ice-cream-cup.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ice-cream-cup.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ice-cream-scoop-chocolate.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ice-cream-scoop-chocolate.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ice-cream-scoop-mint.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ice-cream-scoop-mint.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/ice-cream.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/ice-cream.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/knife-block.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/knife-block.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/leek.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/leek.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/lemon-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/lemon-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/lemon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/lemon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/loaf-baguette.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/loaf-baguette.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/loaf-round.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/loaf-round.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/loaf.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/loaf.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/lollypop.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/lollypop.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/maki-roe.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/maki-roe.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/maki-salmon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/maki-salmon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/maki-vegetable.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/maki-vegetable.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/meat-cooked.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/meat-cooked.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/meat-patty.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/meat-patty.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/meat-raw.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/meat-raw.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/meat-ribs.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/meat-ribs.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/meat-sausage.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/meat-sausage.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/meat-tenderizer.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/meat-tenderizer.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mincemeat-pie.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mincemeat-pie.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mortar-pestle.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mortar-pestle.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mortar.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mortar.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/muffin.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/muffin.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mug.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mug.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mushroom-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mushroom-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mushroom.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mushroom.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mussel-open.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mussel-open.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/mussel.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/mussel.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/onion-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/onion-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/onion.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/onion.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/orange.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/orange.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pan-stew.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pan-stew.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pan.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pan.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pancakes.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pancakes.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/paprika-slice.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/paprika-slice.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/paprika.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/paprika.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/peanut-butter.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/peanut-butter.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pear-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pear-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pear.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pear.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pepper-mill.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pepper-mill.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pepper.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pepper.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pie.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pie.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pineapple.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pineapple.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pizza-box.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pizza-box.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pizza-cutter.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pizza-cutter.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pizza.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pizza.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/plate-broken.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/plate-broken.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/plate-deep.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/plate-deep.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/plate-dinner.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/plate-dinner.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/plate-rectangle.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/plate-rectangle.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/plate-sauerkraut.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/plate-sauerkraut.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/plate.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/plate.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/popsicle-chocolate.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/popsicle-chocolate.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/popsicle-stick.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/popsicle-stick.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/popsicle.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/popsicle.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pot-lid.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pot-lid.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pot-stew-lid.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pot-stew-lid.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pot-stew.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pot-stew.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pot.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pot.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pudding.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pudding.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pumpkin-basic.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pumpkin-basic.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/pumpkin.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/pumpkin.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/radish.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/radish.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/rice-ball.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/rice-ball.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/rollingPin.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/rollingPin.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/salad.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/salad.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sandwich.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sandwich.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sausage-half.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sausage-half.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sausage.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sausage.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/shaker-pepper.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/shaker-pepper.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/shaker-salt.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/shaker-salt.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/skewer-vegetables.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/skewer-vegetables.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/skewer.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/skewer.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/soda-bottle.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/soda-bottle.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/soda-can-crushed.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/soda-can-crushed.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/soda-can.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/soda-can.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/soda-glass.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/soda-glass.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/soda.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/soda.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/soy.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/soy.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/steamer.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/steamer.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/strawberry.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/strawberry.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/styrofoam-dinner.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/styrofoam-dinner.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/styrofoam.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/styrofoam.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sub.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sub.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sundae.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sundae.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sushi-egg.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sushi-egg.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/sushi-salmon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/sushi-salmon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/taco.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/taco.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/tajine-lid.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/tajine-lid.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/tajine.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/tajine.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/tomato-slice.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/tomato-slice.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/tomato.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/tomato.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/turkey.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/turkey.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/utensil-fork.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/utensil-fork.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/utensil-knife.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/utensil-knife.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/utensil-spoon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/utensil-spoon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/waffle.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/waffle.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/watermelon.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/watermelon.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/whipped-cream.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/whipped-cream.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/whisk.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/whisk.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/whole-ham.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/whole-ham.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/wholer-ham.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/wholer-ham.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/wine-red.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/wine-red.fbx"
+    },
+    {
+      "id": "Food-Kit/Models/FBX-format/wine-white.fbx",
+      "url": "/assets/lowpoly/Food-Kit/Models/FBX-format/wine-white.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bed_floor.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bed_floor.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_center_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_center_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_center_stoneRound.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_center_stoneRound.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_center_wood.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_center_wood.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_center_woodRound.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_center_woodRound.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_side_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_side_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_side_stoneRound.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_side_stoneRound.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_side_wood.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_side_wood.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_side_woodRound.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_side_woodRound.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_stoneNarrow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_stoneNarrow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_stoneRound.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_stoneRound.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_stoneRoundNarrow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_stoneRoundNarrow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_wood.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_wood.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_woodNarrow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_woodNarrow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_woodRound.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_woodRound.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/bridge_woodRoundNarrow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/bridge_woodRoundNarrow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cactus_short.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cactus_short.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/campfire_bricks.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/campfire_bricks.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/campfire_logs.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/campfire_logs.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/campfire_planks.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/campfire_planks.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/campfire_stones.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/campfire_stones.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/canoe_paddle.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/canoe_paddle.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/canoe.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/canoe.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_block_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_block_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_block_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_block_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockCave_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockCave_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockCave_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockCave_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockDiagonal_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockDiagonal_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockDiagonal_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockDiagonal_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockHalf_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockHalf_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockHalf_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockHalf_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockQuarter_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockQuarter_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockQuarter_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockQuarter_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockSlope_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockSlope_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockSlope_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockSlope_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockSlopeHalfWalls_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockSlopeHalfWalls_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockSlopeHalfWalls_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockSlopeHalfWalls_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockSlopeWalls_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockSlopeWalls_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_blockSlopeWalls_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_blockSlopeWalls_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cave_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cave_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cave_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cave_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_corner_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_corner_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_corner_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_corner_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerInner_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerInner_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerInner_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerInner_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerInnerLarge_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerInnerLarge_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerInnerLarge_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerInnerLarge_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerInnerTop_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerInnerTop_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerInnerTop_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerInnerTop_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerLarge_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerLarge_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerLarge_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerLarge_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerTop_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerTop_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_cornerTop_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_cornerTop_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_diagonal_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_diagonal_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_diagonal_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_diagonal_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_half_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_half_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_half_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_half_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_halfCorner_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_halfCorner_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_halfCorner_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_halfCorner_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_halfCornerInner_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_halfCornerInner_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_halfCornerInner_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_halfCornerInner_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_large_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_large_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_large_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_large_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_steps_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_steps_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_steps_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_steps_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_stepsCorner_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_stepsCorner_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_stepsCorner_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_stepsCorner_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_stepsCornerInner_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_stepsCornerInner_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_stepsCornerInner_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_stepsCornerInner_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_top_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_top_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_top_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_top_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_topDiagonal_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_topDiagonal_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_topDiagonal_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_topDiagonal_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_waterfall_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_waterfall_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_waterfall_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_waterfall_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_waterfallTop_rock.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_waterfallTop_rock.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/cliff_waterfallTop_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/cliff_waterfallTop_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crop_carrot.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crop_carrot.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crop_melon.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crop_melon.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crop_pumpkin.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crop_pumpkin.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crop_turnip.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crop_turnip.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_bambooStageA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_bambooStageA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_bambooStageB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_bambooStageB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_cornStageA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_cornStageA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_cornStageB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_cornStageB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_cornStageC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_cornStageC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_cornStageD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_cornStageD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtDoubleRow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtDoubleRow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtDoubleRowCorner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtDoubleRowCorner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtDoubleRowEnd.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtDoubleRowEnd.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtRow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtRow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtRowCorner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtRowCorner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtRowEnd.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtRowEnd.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_dirtSingle.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_dirtSingle.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_leafsStageA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_leafsStageA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_leafsStageB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_leafsStageB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_wheatStageA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_wheatStageA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/crops_wheatStageB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/crops_wheatStageB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_bend.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_bend.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_bendCenter.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_bendCenter.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_corner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_corner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_gate.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_gate.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_planks.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_planks.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_planksDouble.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_planksDouble.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_simple.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_simple.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_simpleCenter.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_simpleCenter.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_simpleDiagonal.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_simpleDiagonal.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_simpleDiagonalCenter.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_simpleDiagonalCenter.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_simpleHigh.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_simpleHigh.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/fence_simpleLow.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/fence_simpleLow.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_purpleA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_purpleA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_purpleB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_purpleB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_purpleC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_purpleC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_redA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_redA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_redB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_redB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_redC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_redC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_yellowA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_yellowA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_yellowB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_yellowB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/flower_yellowC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/flower_yellowC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/grass_large.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/grass_large.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/grass_leafs.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/grass_leafs.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/grass_leafsLarge.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/grass_leafsLarge.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/grass.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/grass.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_grass.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_grass.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathBend.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathBend.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathBendBank.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathBendBank.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathCorner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathCorner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathCornerSmall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathCornerSmall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathCross.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathCross.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathEnd.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathEnd.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathEndClosed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathEndClosed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathOpen.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathOpen.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathRocks.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathRocks.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathSide.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathSide.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathSideOpen.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathSideOpen.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathSplit.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathSplit.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathStraight.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathStraight.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_pathTile.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_pathTile.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverBend.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverBend.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverBendBank.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverBendBank.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverCorner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverCorner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverCornerSmall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverCornerSmall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverCross.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverCross.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverEnd.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverEnd.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverEndClosed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverEndClosed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverOpen.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverOpen.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverRocks.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverRocks.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverSide.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverSide.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverSideOpen.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverSideOpen.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverSplit.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverSplit.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverStraight.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverStraight.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/ground_riverTile.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/ground_riverTile.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/hanging_moss.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/hanging_moss.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/lily_large.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/lily_large.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/lily_small.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/lily_small.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/log_large.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/log_large.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/log_stack.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/log_stack.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/log_stackLarge.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/log_stackLarge.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/log.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/log.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/mushroom_red.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/mushroom_red.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/mushroom_redGroup.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/mushroom_redGroup.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/mushroom_redTall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/mushroom_redTall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/mushroom_tan.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/mushroom_tan.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/mushroom_tanGroup.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/mushroom_tanGroup.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/mushroom_tanTall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/mushroom_tanTall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_stoneCircle.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_stoneCircle.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_stoneCorner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_stoneCorner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_stoneEnd.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_stoneEnd.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_wood.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_wood.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_woodCorner.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_woodCorner.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/path_woodEnd.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/path_woodEnd.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_bush.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_bush.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_bushDetailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_bushDetailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_bushLarge.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_bushLarge.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_bushLargeTriangle.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_bushLargeTriangle.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_bushSmall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_bushSmall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_bushTriangle.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_bushTriangle.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_flatShort.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_flatShort.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/plant_flatTall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/plant_flatTall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/platform_beach.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/platform_beach.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/platform_grass.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/platform_grass.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/platform_stone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/platform_stone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/pot_large.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/pot_large.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/pot_small.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/pot_small.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_largeA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_largeA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_largeB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_largeB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_largeC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_largeC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_largeD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_largeD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_largeE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_largeE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_largeF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_largeF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallFlatA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallFlatA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallFlatB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallFlatB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallFlatC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallFlatC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallG.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallG.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallH.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallH.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallI.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallI.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallTopA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallTopA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_smallTopB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_smallTopB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallG.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallG.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallH.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallH.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallI.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallI.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/rock_tallJ.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/rock_tallJ.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/sign.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/sign.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/statue_block.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/statue_block.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/statue_column.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/statue_column.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/statue_columnDamaged.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/statue_columnDamaged.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/statue_head.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/statue_head.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/statue_obelisk.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/statue_obelisk.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/statue_ring.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/statue_ring.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_largeA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_largeA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_largeB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_largeB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_largeC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_largeC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_largeD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_largeD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_largeE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_largeE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_largeF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_largeF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallFlatA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallFlatA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallFlatB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallFlatB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallFlatC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallFlatC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallG.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallG.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallH.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallH.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallI.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallI.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallTopA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallTopA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_smallTopB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_smallTopB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallG.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallG.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallH.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallH.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallI.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallI.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stone_tallJ.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stone_tallJ.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_old.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_old.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_oldTall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_oldTall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_round.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_round.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_roundDetailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_roundDetailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_square.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_square.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_squareDetailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_squareDetailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/stump_squareDetailedWide.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/stump_squareDetailedWide.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tent_detailedClosed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tent_detailedClosed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tent_detailedOpen.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tent_detailedOpen.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tent_smallClosed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tent_smallClosed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tent_smallOpen.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tent_smallOpen.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_blocks_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_blocks_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_blocks_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_blocks_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_blocks.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_blocks.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_cone_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_cone_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_cone_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_cone_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_cone.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_cone.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_default_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_default_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_default_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_default_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_default.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_default.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_detailed_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_detailed_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_detailed_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_detailed_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_detailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_detailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_fat_darkh.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_fat_darkh.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_fat_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_fat_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_fat.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_fat.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_oak_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_oak_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_oak_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_oak_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_oak.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_oak.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_palm.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_palm.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_palmBend.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_palmBend.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_palmDetailedShort.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_palmDetailedShort.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_palmDetailedTall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_palmDetailedTall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_palmShort.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_palmShort.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_palmTall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_palmTall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineDefaultA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineDefaultA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineDefaultB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineDefaultB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineGroundA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineGroundA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineGroundB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineGroundB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineRoundA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineRoundA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineRoundB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineRoundB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineRoundC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineRoundC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineRoundD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineRoundD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineRoundE.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineRoundE.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineRoundF.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineRoundF.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineSmallA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineSmallA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineSmallB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineSmallB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineSmallC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineSmallC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineSmallD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineSmallD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallA_detailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallA_detailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallA.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallA.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallB_detailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallB_detailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallB.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallB.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallC_detailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallC_detailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallC.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallC.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallD_detailed.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallD_detailed.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_pineTallD.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_pineTallD.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_plateau_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_plateau_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_plateau_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_plateau_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_plateau.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_plateau.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_simple_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_simple_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_simple_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_simple_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_simple.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_simple.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_small_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_small_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_small_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_small_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_small.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_small.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_tall_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_tall_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_tall_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_tall_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_tall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_tall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_thin_dark.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_thin_dark.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_thin_fall.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_thin_fall.fbx"
+    },
+    {
+      "id": "Nature-Kit/Models/FBX-format/tree_thin.fbx",
+      "url": "/assets/lowpoly/Nature-Kit/Models/FBX-format/tree_thin.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/barrel.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/barrel.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/boat-row-large.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/boat-row-large.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/boat-row-small.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/boat-row-small.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/bottle-large.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/bottle-large.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/bottle.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/bottle.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/cannon-ball.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/cannon-ball.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/cannon-mobile.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/cannon-mobile.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/cannon.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/cannon.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/castle-door.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/castle-door.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/castle-gate.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/castle-gate.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/castle-wall.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/castle-wall.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/castle-window.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/castle-window.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/chest.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/chest.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/crate-bottles.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/crate-bottles.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/crate.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/crate.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-high-pennant.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-high-pennant.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-high.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-high.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-pennant.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-pennant.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-pirate-high-pennant.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-pirate-high-pennant.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-pirate-high.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-pirate-high.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-pirate-pennant.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-pirate-pennant.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag-pirate.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag-pirate.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/flag.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/flag.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/grass-patch.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/grass-patch.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/grass-plant.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/grass-plant.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/grass.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/grass.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/hole.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/hole.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/mast-ropes.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/mast-ropes.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/mast.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/mast.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/palm-bend.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/palm-bend.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/palm-detailed-bend.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/palm-detailed-bend.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/palm-detailed-straight.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/palm-detailed-straight.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/palm-straight.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/palm-straight.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/patch-grass-foliage.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/patch-grass-foliage.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/patch-grass.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/patch-grass.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/patch-sand-foliage.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/patch-sand-foliage.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/patch-sand.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/patch-sand.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/platform-planks.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/platform-planks.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/platform.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/platform.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/rocks-a.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/rocks-a.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/rocks-b.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/rocks-b.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/rocks-c.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/rocks-c.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/rocks-sand-a.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/rocks-sand-a.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/rocks-sand-b.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/rocks-sand-b.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/rocks-sand-c.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/rocks-sand-c.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-ghost.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-ghost.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-large.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-large.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-medium.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-medium.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-pirate-large.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-pirate-large.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-pirate-medium.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-pirate-medium.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-pirate-small.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-pirate-small.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-small.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-small.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/ship-wreck.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/ship-wreck.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-fence-sides.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-fence-sides.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-fence.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-fence.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-platform-dock-small.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-platform-dock-small.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-platform-dock.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-platform-dock.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-platform-small.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-platform-small.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-platform.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-platform.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure-roof.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure-roof.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/structure.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/structure.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tool-paddle.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tool-paddle.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tool-shovel.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tool-shovel.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-base-door.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-base-door.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-base.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-base.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-complete-large.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-complete-large.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-complete-small.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-complete-small.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-middle-windows.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-middle-windows.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-middle.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-middle.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-roof.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-roof.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-top.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-top.fbx"
+    },
+    {
+      "id": "Pirate-Kit/Models/FBX-format/tower-watch.fbx",
+      "url": "/assets/lowpoly/Pirate-Kit/Models/FBX-format/tower-watch.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/arrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/arrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/arrows.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/arrows.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/barrel.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/barrel.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-corner-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-corner-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-corner-overhang-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-corner-overhang-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-corner-overhang.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-corner-overhang.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-curve-half.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-curve-half.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-curve-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-curve-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-curve.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-curve.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-edge.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-edge.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-large-slope-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-large-slope-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-large-slope-steep-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-large-slope-steep-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-large-slope-steep.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-large-slope-steep.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-large-slope.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-large-slope.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-large-tall.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-large-tall.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-low-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-low-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-low-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-low-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-low-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-low-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-low-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-low-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-edge.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-edge.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope-steep-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope-steep-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope-steep.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope-steep.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-large-slope.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-large-tall.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-large-tall.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-low-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-low-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-low-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-low-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-low-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-low-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-low-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-low-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass-overhang-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass-overhang-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-grass.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-grass.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-moving-blue.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-moving-blue.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-moving-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-moving-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-moving.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-moving.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-corner-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-corner-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-corner-overhang-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-corner-overhang-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-corner-overhang.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-corner-overhang.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-curve-half.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-curve-half.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-curve-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-curve-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-curve.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-curve.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-edge.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-edge.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-large-slope-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-large-slope-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-large-slope-steep-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-large-slope-steep-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-large-slope-steep.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-large-slope-steep.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-large-slope.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-large-slope.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-large-tall.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-large-tall.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-low-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-low-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-low-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-low-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-low-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-low-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-low-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-low-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-edge.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-edge.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope-steep-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope-steep-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope-steep.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope-steep.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-large-slope.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-large-tall.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-large-tall.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-low-hexagon.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-low-hexagon.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-low-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-low-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-low-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-low-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-low-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-low-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-low.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-low.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow-overhang-narrow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow-overhang-narrow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/block-snow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/block-snow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/bomb.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/bomb.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/brick.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/brick.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/button-round.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/button-round.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/button-square.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/button-square.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/character-oobi.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/character-oobi.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/character-oodi.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/character-oodi.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/character-ooli.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/character-ooli.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/character-oopi.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/character-oopi.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/character-oozi.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/character-oozi.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/chest.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/chest.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/coin-bronze.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/coin-bronze.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/coin-gold.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/coin-gold.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/coin-silver.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/coin-silver.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/conveyor-belt.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/conveyor-belt.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/crate-item-strong.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/crate-item-strong.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/crate-item.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/crate-item.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/crate-strong.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/crate-strong.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/crate.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/crate.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/door-large-open.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/door-large-open.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/door-open.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/door-open.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/door-rotate-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/door-rotate-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/door-rotate.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/door-rotate.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-broken.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-broken.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-corner-curved.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-corner-curved.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-low-broken.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-low-broken.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-low-corner-curved.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-low-corner-curved.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-low-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-low-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-low-straight.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-low-straight.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-rope.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-rope.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/fence-straight.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/fence-straight.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/flag.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/flag.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/flowers-tall.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/flowers-tall.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/flowers.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/flowers.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/grass.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/grass.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/heart.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/heart.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/hedge-corner.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/hedge-corner.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/hedge.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/hedge.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/jewel.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/jewel.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/key.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/key.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/ladder-broken.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/ladder-broken.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/ladder-long.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/ladder-long.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/ladder.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/ladder.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/lever.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/lever.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/lock.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/lock.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/mushrooms.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/mushrooms.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/pipe.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/pipe.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/plant.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/plant.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/platform-fortified.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/platform-fortified.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/platform-overhang.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/platform-overhang.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/platform-ramp.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/platform-ramp.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/platform.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/platform.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/poles.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/poles.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/rocks.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/rocks.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/saw.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/saw.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/sign.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/sign.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/spike-block-wide.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/spike-block-wide.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/spike-block.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/spike-block.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/spring.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/spring.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/star.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/star.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/stones.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/stones.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/trap-spikes-large.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/trap-spikes-large.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/trap-spikes.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/trap-spikes.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/tree-pine-small.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/tree-pine-small.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/tree-pine-snow-small.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/tree-pine-snow-small.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/tree-pine-snow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/tree-pine-snow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/tree-pine.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/tree-pine.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/tree-snow.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/tree-snow.fbx"
+    },
+    {
+      "id": "Platformer-Kit/Models/FBX-format/tree.fbx",
+      "url": "/assets/lowpoly/Platformer-Kit/Models/FBX-format/tree.fbx"
+    }
+  ]
+}
