@@ -22,6 +22,9 @@
 .DS_Store
 *.pem
 
+# local audio masters (GitHub 100MB limit; README streams preview from CDN)
+/assets/*.flac
+
 # debug
 npm-debug.log*
 yarn-debug.log*
